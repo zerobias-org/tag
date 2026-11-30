@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/tag-bundle",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "All installable tags",
   "author": "team@zerobias.com",
   "license": "ISC",
@@ -18,6 +18,6 @@
     "dataloader-version": "1.0.0"
   },
   "dependencies": {
-    "@zerobias-org/tag-zerobias-global-tags": "3.0.0"
+    "@zerobias-org/tag-zerobias-global-tags": "3.1.0"
   }
 }
